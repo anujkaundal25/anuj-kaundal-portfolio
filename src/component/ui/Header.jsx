@@ -39,6 +39,7 @@ function Header({ isOpen, onOpenChange }) {
   const scrollToSection = (id, label) => {
     document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
     setActiveTab(label);
+    onOpenChange(false);
   };
 
   return (
